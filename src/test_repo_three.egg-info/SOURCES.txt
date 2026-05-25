@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-src/test_repo_three/__init__.py
-src/test_repo_three/core.py
-src/test_repo_three.egg-info/PKG-INFO
-src/test_repo_three.egg-info/SOURCES.txt
-src/test_repo_three.egg-info/dependency_links.txt
-src/test_repo_three.egg-info/top_level.txt
-tests/test_core.py
